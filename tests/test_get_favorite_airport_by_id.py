@@ -1,0 +1,29 @@
+import requests
+from config.config import *
+
+def test_get_favorite_airports_by_id(token, favorite_id):
+    headers = {
+        "Authorization": f"Bearer {token}"
+    }
+    response = requests.get(f"{base_url}/favorites/{favorite_id}",headers=headers)
+    assert response.status_code == 200
+    print(response.status_code)
+    print(response.text)
+
+def test_get_favorite_airports_with_invalid_id(token):
+    headers = {
+        "Authorization": f"Bearer {token}"
+    }
+    response = requests.get(f"{base_url}/favorites/48",headers=headers)
+    assert response.status_code == 404
+    print(response.status_code)
+    print(response.text)
+
+def test_get_favorite_airports_with_invalid_token():
+    headers = {
+        "Authorization": "Bearer token_salah"
+    }
+    response = requests.get(f"{base_url}/favorites",headers=headers)
+    assert response.status_code == 401
+    print(response.status_code)
+    print(response.text)

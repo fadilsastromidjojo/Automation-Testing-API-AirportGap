@@ -37,6 +37,11 @@ PAYLOAD_DATA = {
         "note": "testing coba kasih notes"
     },
 
+    "create_favorite_airport_for_fixture": {
+        "airport_id": "THU",
+        "note": "testing coba kasih notes"
+    },
+
     "distance_airport": {
         "from": "HLP",
         "to": "NRT"
