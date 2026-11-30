@@ -39,7 +39,7 @@ PAYLOAD_DATA = {
 
     "create_favorite_airport_for_fixture": {
         "airport_id": "THU",
-        "note": "testing coba kasih notes"
+        "note": "testing coba untuk fixtures"
     },
 
     "distance_airport": {
