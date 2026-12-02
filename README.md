@@ -104,9 +104,12 @@ deactivate
 
 ```text
 Automation-Testing-API-AirportGap/
-├── tests/                  # Kumpulan file skenario pengujian API
-│   └── test_airports.py    # Contoh file pengujian endpoint airports
-├── allure-results/         # Folder hasil eksekusi pengujian (otomatis terbuat)
+├── config/                 # Konfigurasi environment, base URL, dan pengaturan API
+├── data/                   # Data pengujian (payload, parameter, dan data skenario API)
+├── fixtures/               # Fixture pengujian (autentikasi token, header, dan setup request)
+├── tests/                  # Kumpulan file skenario pengujian endpoint REST API
+├── .gitignore              # Daftar file dan folder yang diabaikan oleh Git
+├── conftest.py             # Konfigurasi global Pytest dan shared fixtures
 ├── requirements.txt        # Daftar dependensi library Python
 └── README.md               # Dokumentasi proyek
 ```
